@@ -5,7 +5,7 @@ A starter repository for practicing Scala fundamentals toward distributed data p
 ## Repository Structure
 
 ```text
-scalaPractice/
+scala-practice/
 └── src/
     └── main/
         └── scala/
